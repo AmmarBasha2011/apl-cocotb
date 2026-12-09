@@ -1,20 +1,20 @@
 {
-  "name": "cocotb",
-  "package": "cocotb",
-  "version": "1.0.0",
-  "title": "مكتبة cocotb — مكتبة cocotb للغة APL للغة APL",
-  "description": "مكتبة cocotb للغة APL. كلمات عربية للغة APL تلف حزمة cocotb.",
-  "entry": "cocotb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cocotb"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cocotb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cocotb"
+ "name": "cocotb",
+ "package": "cocotb",
+ "version": "1.0.0",
+ "title": "مكتبة cocotb للغة APL",
+ "description": "مكتبة cocotb للغة APL. كلمات عربية للغة APL تلف حزمة cocotb.",
+ "entry": "cocotb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cocotb"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cocotb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cocotb"
 }
