@@ -3,7 +3,7 @@
  "package": "cocotb",
  "version": "1.0.0",
  "title": "مكتبة cocotb للغة APL",
- "description": "مكتبة cocotb للغة APL. كلمات عربية للغة APL تلف حزمة cocotb.",
+ "description": "التحقق من شرائح RTL بلغة بايثون بأسماء عربية: أنواع البتات والمنطق والمصفوفات.",
  "entry": "cocotb_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
